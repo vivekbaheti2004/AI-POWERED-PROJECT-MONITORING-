@@ -1,0 +1,184 @@
+{
+  "dataset": "D:\\bms shreema\\vivekproject\\data\\processed\\projects_processed.csv",
+  "synthetic": true,
+  "target_isolation": [
+    "Cost_Overrun_Percentage",
+    "Time_Overrun_Days",
+    "Risk_Score"
+  ],
+  "cost_overrun": {
+    "linear_regression": {
+      "MAE": 1.7125329315817166,
+      "RMSE": 2.273817769713851,
+      "R2": 0.9607400830422206
+    },
+    "random_forest": {
+      "MAE": 1.2509505000000016,
+      "RMSE": 2.260899817998359,
+      "R2": 0.9611849006463812
+    },
+    "gradient_boosting": {
+      "MAE": 1.4082251573679025,
+      "RMSE": 2.2717022283272446,
+      "R2": 0.9608131032665886
+    },
+    "xgboost": {
+      "MAE": 1.4374221190512182,
+      "RMSE": 2.529140808960334,
+      "R2": 0.95142821289773
+    }
+  },
+  "time_overrun": {
+    "linear_regression": {
+      "MAE": 116.73669910176464,
+      "RMSE": 136.6237639453238,
+      "R2": -0.014546514026071655
+    },
+    "random_forest": {
+      "MAE": 115.35325000000003,
+      "RMSE": 138.60516619249802,
+      "R2": -0.04418706036985798
+    },
+    "gradient_boosting": {
+      "MAE": 117.72024962157904,
+      "RMSE": 140.56887997841366,
+      "R2": -0.07398407137056684
+    },
+    "xgboost": {
+      "MAE": 124.10710703790188,
+      "RMSE": 154.1065985248675,
+      "R2": -0.2908088688542112
+    }
+  },
+  "risk_classification": {
+    "logistic_regression": {
+      "precision_macro": 0.6039976689976689,
+      "recall_macro": 0.5764880952380953,
+      "f1_macro": 0.5820987654320987,
+      "roc_auc_ovr": 0.9593701252052546,
+      "confusion_matrix": [
+        [
+          37,
+          5,
+          0,
+          0
+        ],
+        [
+          2,
+          37,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    "random_forest": {
+      "precision_macro": 0.5762822869749058,
+      "recall_macro": 0.5514880952380952,
+      "f1_macro": 0.5576556720879566,
+      "roc_auc_ovr": 0.9493153479064039,
+      "confusion_matrix": [
+        [
+          37,
+          5,
+          0,
+          0
+        ],
+        [
+          6,
+          33,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    "gradient_boosting": {
+      "precision_macro": 0.6925505050505051,
+      "recall_macro": 0.6755952380952381,
+      "f1_macro": 0.6634404924760602,
+      "roc_auc_ovr": 0.9166276316561108,
+      "confusion_matrix": [
+        [
+          40,
+          2,
+          0,
+          0
+        ],
+        [
+          4,
+          35,
+          1,
+          0
+        ],
+        [
+          0,
+          8,
+          6,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "xgboost": {
+      "precision_macro": 0.5580103359173126,
+      "recall_macro": 0.5449404761904761,
+      "f1_macro": 0.5479949354066512,
+      "roc_auc_ovr": 0.9236236951677222,
+      "confusion_matrix": [
+        [
+          38,
+          4,
+          0,
+          0
+        ],
+        [
+          7,
+          31,
+          2,
+          0
+        ],
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "note": "Metrics are from one held-out split of a labeled synthetic demonstration dataset."
+}

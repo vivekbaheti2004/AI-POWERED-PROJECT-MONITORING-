@@ -1,0 +1,8 @@
+{
+  "source_rows": 505,
+  "duplicate_rows": 5,
+  "invalid_rows_removed": 0,
+  "missing_values_after_cleaning": 47,
+  "outlier_rows_flagged": 3,
+  "clean_rows": 500
+}
